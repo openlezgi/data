@@ -1,0 +1,94 @@
+
+[
+  {
+    "id": "asvarov-train",
+    "path": "raw/lezgi-rus-azer-corpus/parallel/train.csv",
+    "format": "csv",
+    "split": "train",
+    "columns": {
+      "lez": "lez",
+      "ru": "ru",
+      "az": "az"
+    },
+    "sourceColumn": "source"
+  },
+  {
+    "id": "asvarov-test",
+    "path": "raw/lezgi-rus-azer-corpus/parallel/test.csv",
+    "format": "csv",
+    "split": "test",
+    "columns": {
+      "lez": "lez",
+      "ru": "ru",
+      "az": "az"
+    },
+    "sourceColumn": "source"
+  },
+  {
+    "id": "asvarov-mono",
+    "path": "raw/lezgi-rus-azer-corpus/mono/lezgi_gazet_05102025.csv",
+    "format": "csv",
+    "split": "mono",
+    "columns": {
+      "lez": "lez"
+    }
+  },
+  {
+    "id": "pashaev-books",
+    "path": "raw/lezgi-books-russian-parallel/lezgi-books-russian-parallel.tsv",
+    "format": "tsv",
+    "split": "unassigned",
+    "columns": {
+      "lez": "lezgi",
+      "ru": "russian"
+    }
+  },
+  {
+    "id": "pashaev-lezgichal",
+    "path": "raw/lezgichal-parallel/lezgichal-lezgi-russian-parallel.tsv",
+    "format": "tsv",
+    "split": "unassigned",
+    "columns": {
+      "lez": "lezgi",
+      "ru": "russian"
+    }
+  },
+  {
+    "id": "periodicals",
+    "directory": "raw/lezgi-periodicals",
+    "format": "txt",
+    "split": "mono",
+    "language": "lez"
+  },
+  {
+    "id": "kerimova-books",
+    "path": "raw/lez-rus-books/kerimova_kogda_grustyat_gory_auto_aignment.csv",
+    "format": "csv",
+    "split": "unassigned",
+    "columns": {
+      "lez": "lez",
+      "ru": "ru"
+    }
+  },
+  {
+    "id": "luv-tse",
+    "path": "raw/lez-rus-books/luv_tse.csv",
+    "format": "csv",
+    "split": "unassigned",
+    "columns": {
+      "lez": "lez",
+      "ru": "ru"
+    }
+  },
+  {
+    "id": "stalskiy-bio",
+    "path": "raw/lez-rus-books/stalskiy_bio.csv",
+    "format": "csv",
+    "split": "unassigned",
+    "columns": {
+      "lez": "lez",
+      "ru": "ru"
+    }
+  }
+]
+

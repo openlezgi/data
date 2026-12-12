@@ -1,0 +1,146 @@
+
+[
+    {
+        "id": "ids",
+        "name": "Intercontinental Dictionary Series",
+        "url": "https://github.com/intercontinental-dictionary-series/ids",
+        "localPath": "raw/ids",
+        "categories": ["lexicon"],
+        "languages": ["lez"],
+        "formats": ["CLDF", "CSV"],
+        "declaredLicense": "CC-BY-4.0"
+    },
+    {
+        "id": "northeuralex",
+        "name": "NorthEuraLex",
+        "url": "https://github.com/lexibank/northeuralex",
+        "localPath": "raw/northeuralex",
+        "categories": ["lexicon", "phonology"],
+        "languages": ["lez"],
+        "formats": ["CLDF", "CSV"],
+        "declaredLicense": "CC-BY-4.0"
+    },
+    {
+        "id": "asvarov-corpus",
+        "name": "Lezgian-Russian-Azerbaijani Corpus",
+        "url": "https://huggingface.co/datasets/AlidarAsvarov/lezgi-rus-azer-corpus",
+        "localPath": "raw/lezgi-rus-azer-corpus",
+        "categories": ["parallel-corpus", "monolingual-corpus"],
+        "languages": ["lez", "ru", "az"],
+        "formats": ["CSV"],
+        "declaredLicense": "MIT",
+        "authors": [
+            {"name": "Alidar Asvarov"},
+            {"name": "Andrey Grabovoy"}
+        ]
+    },
+    {
+        "id": "pashaev-books",
+        "name": "Lezgian-Russian Parallel Books",
+        "url": "https://huggingface.co/datasets/vadim-pashaev/lezgi-books-russian-parallel",
+        "localPath": "raw/lezgi-books-russian-parallel",
+        "categories": ["parallel-corpus", "literature"],
+        "languages": ["lez", "ru"],
+        "formats": ["TSV"],
+        "declaredLicense": null
+    },
+    {
+        "id": "pashaev-lezgichal",
+        "name": "LezgiChal Parallel Corpus",
+        "url": "https://huggingface.co/datasets/vadim-pashaev/lezgichal-lezgi-russian-parallel",
+        "localPath": "raw/lezgichal-parallel",
+        "categories": ["parallel-corpus"],
+        "languages": ["lez", "ru"],
+        "formats": ["TSV"],
+        "declaredLicense": null
+    },
+    {
+        "id": "lezgi-periodicals",
+        "name": "Lezgian Periodicals",
+        "url": "https://huggingface.co/datasets/AlidarAsvarov/lezgi-periodicals",
+        "localPath": "raw/lezgi-periodicals",
+        "categories": ["monolingual-corpus"],
+        "languages": ["lez"],
+        "formats": ["TXT"],
+        "declaredLicense": "MIT"
+    },
+    {
+        "id": "lez-rus-books",
+        "name": "Lezgian-Russian Books",
+        "url": "https://huggingface.co/datasets/AlidarAsvarov/lez-rus-books",
+        "localPath": "raw/lez-rus-books",
+        "categories": ["parallel-corpus", "literature"],
+        "languages": ["lez", "ru"],
+        "formats": ["CSV"],
+        "declaredLicense": "MIT"
+    },
+    {
+        "id": "dagwoman",
+        "name": "Dagwoman Parallel Corpus",
+        "url": "https://huggingface.co/datasets/AlidarAsvarov/dagwoman-parallel",
+        "localPath": "raw/dagwoman-parallel",
+        "categories": ["parallel-corpus"],
+        "languages": [],
+        "formats": [],
+        "declaredLicense": null,
+        "restricted": true
+    },
+    {
+        "id": "grambank",
+        "name": "Grambank",
+        "url": "https://github.com/grambank/grambank",
+        "localPath": "raw/grammar/grambank",
+        "categories": ["grammar"],
+        "languages": ["lez"],
+        "formats": ["CLDF", "CSV"],
+        "declaredLicense": null
+    },
+    {
+        "id": "wals",
+        "name": "World Atlas of Language Structures",
+        "url": "https://github.com/cldf-datasets/wals",
+        "localPath": "raw/grammar/wals",
+        "categories": ["grammar", "phonology"],
+        "languages": ["lez"],
+        "formats": ["CLDF", "CSV"],
+        "declaredLicense": null
+    },
+    {
+        "id": "glottolog",
+        "name": "Glottolog",
+        "url": "https://github.com/glottolog/glottolog",
+        "localPath": "raw/dialects/glottolog",
+        "categories": ["dialect", "research"],
+        "languages": ["lez"],
+        "formats": ["INI"],
+        "declaredLicense": null
+    },
+    {
+        "id": "quba-fieldwork",
+        "name": "Urban Fieldwork: Quba-Lezgi",
+        "url": "https://zenodo.org/records/3711640",
+        "doi": "10.5281/zenodo.3711640",
+        "localPath": "raw/speech/quba-fieldwork",
+        "categories": ["speech", "lexicon", "phonology", "dialect"],
+        "languages": ["lez"],
+        "formats": ["WAV", "EAF", "XML"],
+        "declaredLicense": "CC-BY-4.0",
+        "authors": [
+            {"name": "William-Philip Hesse"}
+        ]
+    },
+    {
+        "id": "haspelmath-tense",
+        "name": "The Tense System of Lezgian",
+        "url": "https://zenodo.org/records/227096",
+        "localPath": "raw/grammar/haspelmath-tense-system.pdf",
+        "categories": ["grammar", "research"],
+        "languages": ["lez"],
+        "formats": ["PDF"],
+        "declaredLicense": null,
+        "authors": [
+            {"name": "Martin Haspelmath"}
+        ]
+    }
+]
+

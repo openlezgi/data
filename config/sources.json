@@ -1,0 +1,572 @@
+{
+  "specificationVersion": "0.1.0",
+  "sources": [
+    {
+      "id": "ids",
+      "name": "Intercontinental Dictionary Series",
+      "url": "https://github.com/intercontinental-dictionary-series/ids",
+      "authors": [],
+      "categories": [
+        "lexicon"
+      ],
+      "languages": [
+        "lez"
+      ],
+      "formats": [
+        "CLDF",
+        "CSV"
+      ],
+      "license": {
+        "declared": "CC-BY-4.0",
+        "reviewed": false,
+        "permissions": {
+          "research": "unknown",
+          "redistribution": "unknown",
+          "modification": "unknown",
+          "commercialUse": "unknown",
+          "modelTraining": "unknown"
+        },
+        "attributionRequired": null,
+        "shareAlike": null,
+        "evidence": [
+          "https://github.com/intercontinental-dictionary-series/ids"
+        ],
+        "notes": [
+          "Declared license is not independently verified."
+        ]
+      },
+      "versions": [
+        {
+          "id": "ids-a7111dca3597c26a",
+          "revision": "bf6c9f8c7d25c15e61e338f3ed29ae46b844c0f8",
+          "checksum": "a7111dca3597c26a9406306c42d6679c267fa752c10ad4473d3407dad7cf69ca"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "northeuralex",
+      "name": "NorthEuraLex",
+      "url": "https://github.com/lexibank/northeuralex",
+      "authors": [],
+      "categories": [
+        "lexicon",
+        "phonology"
+      ],
+      "languages": [
+        "lez"
+      ],
+      "formats": [
+        "CLDF",
+        "CSV"
+      ],
+      "license": {
+        "declared": "CC-BY-4.0",
+        "reviewed": false,
+        "permissions": {
+          "research": "unknown",
+          "redistribution": "unknown",
+          "modification": "unknown",
+          "commercialUse": "unknown",
+          "modelTraining": "unknown"
+        },
+        "attributionRequired": null,
+        "shareAlike": null,
+        "evidence": [
+          "https://github.com/lexibank/northeuralex"
+        ],
+        "notes": [
+          "Declared license is not independently verified."
+        ]
+      },
+      "versions": [
+        {
+          "id": "northeuralex-a08f4e0bcf82b295",
+          "revision": "e9a8119f25cf6078299132d8c4e7db338d46ff23",
+          "checksum": "a08f4e0bcf82b29592f8a2c22b2caebd8c02d550c6cd70a047ef4a0071b984af"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "asvarov-corpus",
+      "name": "Lezgian-Russian-Azerbaijani Corpus",
+      "url": "https://huggingface.co/datasets/AlidarAsvarov/lezgi-rus-azer-corpus",
+      "authors": [
+        {
+          "name": "Alidar Asvarov"
+        },
+        {
+          "name": "Andrey Grabovoy"
+        }
+      ],
+      "categories": [
+        "parallel-corpus",
+        "monolingual-corpus"
+      ],
+      "languages": [
+        "lez",
+        "ru",
+        "az"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": {
+        "declared": "MIT",
+        "reviewed": false,
+        "permissions": {
+          "research": "unknown",
+          "redistribution": "unknown",
+          "modification": "unknown",
+          "commercialUse": "unknown",
+          "modelTraining": "unknown"
+        },
+        "attributionRequired": null,
+        "shareAlike": null,
+        "evidence": [
+          "https://huggingface.co/datasets/AlidarAsvarov/lezgi-rus-azer-corpus"
+        ],
+        "notes": [
+          "Declared license is not independently verified."
+        ]
+      },
+      "versions": [
+        {
+          "id": "asvarov-corpus-47752c107389cd6d",
+          "revision": "7533b887a8bda85d7556ff2a0f1fc601a7fc7aa3",
+          "checksum": "47752c107389cd6d777a543d832a2e8f0fc1e091822b1141b1cdce62f6a008dd"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "pashaev-books",
+      "name": "Lezgian-Russian Parallel Books",
+      "url": "https://huggingface.co/datasets/vadim-pashaev/lezgi-books-russian-parallel",
+      "authors": [],
+      "categories": [
+        "parallel-corpus",
+        "literature"
+      ],
+      "languages": [
+        "lez",
+        "ru"
+      ],
+      "formats": [
+        "TSV"
+      ],
+      "license": {
+        "declared": null,
+        "reviewed": false,
+        "permissions": {
+          "research": "unknown",
+          "redistribution": "unknown",
+          "modification": "unknown",
+          "commercialUse": "unknown",
+          "modelTraining": "unknown"
+        },
+        "attributionRequired": null,
+        "shareAlike": null,
+        "evidence": [
+          "https://huggingface.co/datasets/vadim-pashaev/lezgi-books-russian-parallel"
+        ],
+        "notes": [
+          "Declared license is not independently verified."
+        ]
+      },
+      "versions": [
+        {
+          "id": "pashaev-books-589a3e6267ebca58",
+          "checksum": "589a3e6267ebca58b4b79664ff0799df36c1f5f72f3e51ddc9ab3709b09d1800"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "pashaev-lezgichal",
+      "name": "LezgiChal Parallel Corpus",
+      "url": "https://huggingface.co/datasets/vadim-pashaev/lezgichal-lezgi-russian-parallel",
+      "authors": [],
+      "categories": [
+        "parallel-corpus"
+      ],
+      "languages": [
+        "lez",
+        "ru"
+      ],
+      "formats": [
+        "TSV"
+      ],
+      "license": {
+        "declared": null,
+        "reviewed": false,
+        "permissions": {
+          "research": "unknown",
+          "redistribution": "unknown",
+          "modification": "unknown",
+          "commercialUse": "unknown",
+          "modelTraining": "unknown"
+        },
+        "attributionRequired": null,
+        "shareAlike": null,
+        "evidence": [
+          "https://huggingface.co/datasets/vadim-pashaev/lezgichal-lezgi-russian-parallel"
+        ],
+        "notes": [
+          "Declared license is not independently verified."
+        ]
+      },
+      "versions": [
+        {
+          "id": "pashaev-lezgichal-5c03890f4b40de74",
+          "checksum": "5c03890f4b40de74794c6378bd1656e8257b80e708fc0d9354aea11b7801bd62"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "lezgi-periodicals",
+      "name": "Lezgian Periodicals",
+      "url": "https://huggingface.co/datasets/AlidarAsvarov/lezgi-periodicals",
+      "authors": [],
+      "categories": [
+        "monolingual-corpus"
+      ],
+      "languages": [
+        "lez"
+      ],
+      "formats": [
+        "TXT"
+      ],
+      "license": {
+        "declared": "MIT",
+        "reviewed": false,
+        "permissions": {
+          "research": "unknown",
+          "redistribution": "unknown",
+          "modification": "unknown",
+          "commercialUse": "unknown",
+          "modelTraining": "unknown"
+        },
+        "attributionRequired": null,
+        "shareAlike": null,
+        "evidence": [
+          "https://huggingface.co/datasets/AlidarAsvarov/lezgi-periodicals"
+        ],
+        "notes": [
+          "Declared license is not independently verified."
+        ]
+      },
+      "versions": [
+        {
+          "id": "lezgi-periodicals-057312a435d5d586",
+          "checksum": "057312a435d5d58676d3897e60eae1063aac07a4f15a8a97180bf0065ce76ad4"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "lez-rus-books",
+      "name": "Lezgian-Russian Books",
+      "url": "https://huggingface.co/datasets/AlidarAsvarov/lez-rus-books",
+      "authors": [],
+      "categories": [
+        "parallel-corpus",
+        "literature"
+      ],
+      "languages": [
+        "lez",
+        "ru"
+      ],
+      "formats": [
+        "CSV"
+      ],
+      "license": {
+        "declared": "MIT",
+        "reviewed": false,
+        "permissions": {
+          "research": "unknown",
+          "redistribution": "unknown",
+          "modification": "unknown",
+          "commercialUse": "unknown",
+          "modelTraining": "unknown"
+        },
+        "attributionRequired": null,
+        "shareAlike": null,
+        "evidence": [
+          "https://huggingface.co/datasets/AlidarAsvarov/lez-rus-books"
+        ],
+        "notes": [
+          "Declared license is not independently verified."
+        ]
+      },
+      "versions": [
+        {
+          "id": "lez-rus-books-015e297fa920b5bc",
+          "checksum": "015e297fa920b5bc2492192dab7392b6333e76ec52d84c82067194787fdf07bc"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "dagwoman",
+      "name": "Dagwoman Parallel Corpus",
+      "url": "https://huggingface.co/datasets/AlidarAsvarov/dagwoman-parallel",
+      "authors": [],
+      "categories": [
+        "parallel-corpus"
+      ],
+      "languages": [],
+      "formats": [],
+      "license": {
+        "declared": "cc-by-nc-4.0",
+        "reviewed": false,
+        "permissions": {
+          "research": "unknown",
+          "redistribution": "unknown",
+          "modification": "unknown",
+          "commercialUse": "unknown",
+          "modelTraining": "unknown"
+        },
+        "attributionRequired": null,
+        "shareAlike": null,
+        "evidence": [
+          "https://huggingface.co/datasets/AlidarAsvarov/dagwoman-parallel"
+        ],
+        "notes": [
+          "Declared license is not independently verified."
+        ]
+      },
+      "versions": [],
+      "derivedFrom": []
+    },
+    {
+      "id": "grambank",
+      "name": "Grambank",
+      "url": "https://github.com/grambank/grambank",
+      "authors": [],
+      "categories": [
+        "grammar"
+      ],
+      "languages": [
+        "lez"
+      ],
+      "formats": [
+        "CLDF",
+        "CSV"
+      ],
+      "license": {
+        "declared": null,
+        "reviewed": false,
+        "permissions": {
+          "research": "unknown",
+          "redistribution": "unknown",
+          "modification": "unknown",
+          "commercialUse": "unknown",
+          "modelTraining": "unknown"
+        },
+        "attributionRequired": null,
+        "shareAlike": null,
+        "evidence": [
+          "https://github.com/grambank/grambank"
+        ],
+        "notes": [
+          "Declared license is not independently verified."
+        ]
+      },
+      "versions": [
+        {
+          "id": "grambank-9b1fffa24683fd98",
+          "revision": "37f73da55cf8b426c82383f46a972bc59ce6cf76",
+          "checksum": "9b1fffa24683fd980f4c089bd281c6bb8e84bebf645ba7b15c6a05342a91c104"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "wals",
+      "name": "World Atlas of Language Structures",
+      "url": "https://github.com/cldf-datasets/wals",
+      "authors": [],
+      "categories": [
+        "grammar",
+        "phonology"
+      ],
+      "languages": [
+        "lez"
+      ],
+      "formats": [
+        "CLDF",
+        "CSV"
+      ],
+      "license": {
+        "declared": null,
+        "reviewed": false,
+        "permissions": {
+          "research": "unknown",
+          "redistribution": "unknown",
+          "modification": "unknown",
+          "commercialUse": "unknown",
+          "modelTraining": "unknown"
+        },
+        "attributionRequired": null,
+        "shareAlike": null,
+        "evidence": [
+          "https://github.com/cldf-datasets/wals"
+        ],
+        "notes": [
+          "Declared license is not independently verified."
+        ]
+      },
+      "versions": [
+        {
+          "id": "wals-e10dc030160570f7",
+          "revision": "81298aa26d01fdc11b769bcc7fa87ad9e43d7ccd",
+          "checksum": "e10dc030160570f7bfad77542046b4433053002b317243684187a87469aec4bd"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "glottolog",
+      "name": "Glottolog",
+      "url": "https://github.com/glottolog/glottolog",
+      "authors": [],
+      "categories": [
+        "dialect",
+        "research"
+      ],
+      "languages": [
+        "lez"
+      ],
+      "formats": [
+        "INI"
+      ],
+      "license": {
+        "declared": null,
+        "reviewed": false,
+        "permissions": {
+          "research": "unknown",
+          "redistribution": "unknown",
+          "modification": "unknown",
+          "commercialUse": "unknown",
+          "modelTraining": "unknown"
+        },
+        "attributionRequired": null,
+        "shareAlike": null,
+        "evidence": [
+          "https://github.com/glottolog/glottolog"
+        ],
+        "notes": [
+          "Declared license is not independently verified."
+        ]
+      },
+      "versions": [
+        {
+          "id": "glottolog-fbacec5aef91d1ea",
+          "revision": "8a6689485ee74110d04dd221c576cbda7b2bc6be",
+          "checksum": "fbacec5aef91d1eab777309ed8d389f21a86baed04c44fa478e0df00acd7774b"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "quba-fieldwork",
+      "name": "Urban Fieldwork: Quba-Lezgi",
+      "url": "https://zenodo.org/records/3711640",
+      "doi": "10.5281/zenodo.3711640",
+      "authors": [
+        {
+          "name": "William-Philip Hesse"
+        }
+      ],
+      "categories": [
+        "speech",
+        "lexicon",
+        "phonology",
+        "dialect"
+      ],
+      "languages": [
+        "lez"
+      ],
+      "formats": [
+        "WAV",
+        "EAF",
+        "XML"
+      ],
+      "license": {
+        "declared": "CC-BY-4.0",
+        "reviewed": false,
+        "permissions": {
+          "research": "unknown",
+          "redistribution": "unknown",
+          "modification": "unknown",
+          "commercialUse": "unknown",
+          "modelTraining": "unknown"
+        },
+        "attributionRequired": null,
+        "shareAlike": null,
+        "evidence": [
+          "https://zenodo.org/records/3711640"
+        ],
+        "notes": [
+          "Declared license is not independently verified."
+        ]
+      },
+      "versions": [
+        {
+          "id": "quba-fieldwork-82994675246bb51f",
+          "checksum": "82994675246bb51f2163274cedff1d46c8a67ede1d06267a864e72fe24542ee8"
+        }
+      ],
+      "derivedFrom": []
+    },
+    {
+      "id": "haspelmath-tense",
+      "name": "The Tense System of Lezgian",
+      "url": "https://zenodo.org/records/227096",
+      "authors": [
+        {
+          "name": "Martin Haspelmath"
+        }
+      ],
+      "categories": [
+        "grammar",
+        "research"
+      ],
+      "languages": [
+        "lez"
+      ],
+      "formats": [
+        "PDF"
+      ],
+      "license": {
+        "declared": null,
+        "reviewed": false,
+        "permissions": {
+          "research": "unknown",
+          "redistribution": "unknown",
+          "modification": "unknown",
+          "commercialUse": "unknown",
+          "modelTraining": "unknown"
+        },
+        "attributionRequired": null,
+        "shareAlike": null,
+        "evidence": [
+          "https://zenodo.org/records/227096"
+        ],
+        "notes": [
+          "Declared license is not independently verified."
+        ]
+      },
+      "versions": [
+        {
+          "id": "haspelmath-tense-065c0ee14ae9d948",
+          "checksum": "065c0ee14ae9d948889fbdeec20643fd6b6929214c759bf30ed8bd6cf2f95257"
+        }
+      ],
+      "derivedFrom": []
+    }
+  ]
+}

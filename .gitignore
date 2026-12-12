@@ -1,0 +1,25 @@
+# Original third-party datasets
+/raw/
+
+# Extracted and processed third-party data
+/extracted/
+/processed/
+
+# Dependencies
+/node_modules/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Build output
+/dist/
+
+# More
+/normalized/
+/validated/
+/reports/

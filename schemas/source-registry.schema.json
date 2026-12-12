@@ -1,0 +1,244 @@
+
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "OpenLezgi Source Registry",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "specificationVersion",
+        "sources"
+    ],
+    "properties": {
+        "specificationVersion": {
+            "type": "string",
+            "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "sources": {
+            "type": "array",
+            "items": {
+                "$ref": "#/$defs/source"
+            }
+        }
+    },
+    "$defs": {
+        "identifier": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "permission": {
+            "enum": [
+                "allowed",
+                "conditional",
+                "prohibited",
+                "unknown"
+            ]
+        },
+        "contributor": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name"],
+            "properties": {
+                "name": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "role": {
+                    "type": "string"
+                },
+                "orcid": {
+                    "type": "string"
+                }
+            }
+        },
+        "license": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "declared",
+                "reviewed",
+                "permissions",
+                "attributionRequired",
+                "shareAlike",
+                "evidence",
+                "notes"
+            ],
+            "properties": {
+                "declared": {
+                    "type": ["string", "null"]
+                },
+                "reviewed": {
+                    "type": "boolean"
+                },
+                "permissions": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                        "research",
+                        "redistribution",
+                        "modification",
+                        "commercialUse",
+                        "modelTraining"
+                    ],
+                    "properties": {
+                        "research": {
+                            "$ref": "#/$defs/permission"
+                        },
+                        "redistribution": {
+                            "$ref": "#/$defs/permission"
+                        },
+                        "modification": {
+                            "$ref": "#/$defs/permission"
+                        },
+                        "commercialUse": {
+                            "$ref": "#/$defs/permission"
+                        },
+                        "modelTraining": {
+                            "$ref": "#/$defs/permission"
+                        }
+                    }
+                },
+                "attributionRequired": {
+                    "type": ["boolean", "null"]
+                },
+                "shareAlike": {
+                    "type": ["boolean", "null"]
+                },
+                "evidence": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "notes": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "version": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id"],
+            "properties": {
+                "id": {
+                    "$ref": "#/$defs/identifier"
+                },
+                "version": {
+                    "type": "string"
+                },
+                "revision": {
+                    "type": "string"
+                },
+                "doi": {
+                    "type": "string"
+                },
+                "retrievedAt": {
+                    "type": "string",
+                    "format": "date-time"
+                },
+                "checksum": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$"
+                },
+                "localPath": {
+                    "type": "string"
+                }
+            }
+        },
+        "source": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "id",
+                "name",
+                "url",
+                "authors",
+                "categories",
+                "languages",
+                "formats",
+                "license",
+                "versions",
+                "derivedFrom"
+            ],
+            "properties": {
+                "id": {
+                    "$ref": "#/$defs/identifier"
+                },
+                "name": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "description": {
+                    "type": "string"
+                },
+                "url": {
+                    "type": "string",
+                    "format": "uri"
+                },
+                "doi": {
+                    "type": "string"
+                },
+                "authors": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/contributor"
+                    }
+                },
+                "categories": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "minItems": 1,
+                    "items": {
+                        "enum": [
+                            "lexicon",
+                            "grammar",
+                            "morphology",
+                            "phonology",
+                            "parallel-corpus",
+                            "monolingual-corpus",
+                            "annotated-corpus",
+                            "dialect",
+                            "speech",
+                            "literature",
+                            "research"
+                        ]
+                    }
+                },
+                "languages": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "items": {
+                        "type": "string",
+                        "pattern": "^[a-z]{2,3}$"
+                    }
+                },
+                "formats": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "license": {
+                    "$ref": "#/$defs/license"
+                },
+                "versions": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/version"
+                    }
+                },
+                "derivedFrom": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "items": {
+                        "$ref": "#/$defs/identifier"
+                    }
+                }
+            }
+        }
+    }
+}
+
