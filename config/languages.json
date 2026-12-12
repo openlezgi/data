@@ -1,0 +1,233 @@
+{
+  "specificationVersion": "0.1.0",
+  "languages": [
+    {
+      "id": "lez",
+      "name": "Lezgian",
+      "nativeName": "Лезги чӀал",
+      "identifiers": {
+        "iso6393": "lez",
+        "glottocode": "lezg1247"
+      },
+      "scripts": [
+        "Cyrl",
+        "Latn"
+      ],
+      "primaryScript": "Cyrl",
+      "provenance": [
+        {
+          "sourceId": "glottolog",
+          "sourceVersionId": "glottolog-fbacec5aef91d1ea",
+          "originalRecordId": "lezg1247"
+        }
+      ]
+    },
+    {
+      "id": "ru",
+      "name": "Russian",
+      "nativeName": "Русский",
+      "identifiers": {
+        "iso6391": "ru",
+        "iso6393": "rus"
+      },
+      "scripts": [
+        "Cyrl"
+      ],
+      "primaryScript": "Cyrl",
+      "provenance": []
+    },
+    {
+      "id": "az",
+      "name": "Azerbaijani",
+      "nativeName": "Azərbaycan dili",
+      "identifiers": {
+        "iso6391": "az",
+        "iso6393": "aze"
+      },
+      "scripts": [
+        "Latn",
+        "Cyrl",
+        "Arab"
+      ],
+      "primaryScript": "Latn",
+      "provenance": []
+    },
+    {
+      "id": "en",
+      "name": "English",
+      "nativeName": "English",
+      "identifiers": {
+        "iso6391": "en",
+        "iso6393": "eng"
+      },
+      "scripts": [
+        "Latn"
+      ],
+      "primaryScript": "Latn",
+      "provenance": []
+    }
+  ],
+  "varieties": [
+    {
+      "id": "lez-akhty",
+      "languageId": "lez",
+      "name": "Akhty",
+      "kind": "dialect",
+      "identifiers": {
+        "glottocode": "akht1238"
+      },
+      "alternativeNames": [],
+      "provenance": [
+        {
+          "sourceId": "glottolog",
+          "sourceVersionId": "glottolog-fbacec5aef91d1ea",
+          "originalRecordId": "akht1238"
+        }
+      ]
+    },
+    {
+      "id": "lez-anykh",
+      "languageId": "lez",
+      "name": "Anykh",
+      "kind": "dialect",
+      "identifiers": {
+        "glottocode": "anyx1238"
+      },
+      "alternativeNames": [],
+      "provenance": [
+        {
+          "sourceId": "glottolog",
+          "sourceVersionId": "glottolog-fbacec5aef91d1ea",
+          "originalRecordId": "anyx1238"
+        }
+      ]
+    },
+    {
+      "id": "lez-garkin",
+      "languageId": "lez",
+      "name": "Garkin",
+      "kind": "dialect",
+      "identifiers": {
+        "glottocode": "gark1239"
+      },
+      "alternativeNames": [],
+      "provenance": [
+        {
+          "sourceId": "glottolog",
+          "sourceVersionId": "glottolog-fbacec5aef91d1ea",
+          "originalRecordId": "gark1239"
+        }
+      ]
+    },
+    {
+      "id": "lez-gjunej",
+      "languageId": "lez",
+      "name": "Gjunej",
+      "kind": "dialect",
+      "identifiers": {
+        "glottocode": "gjun1238"
+      },
+      "alternativeNames": [],
+      "provenance": [
+        {
+          "sourceId": "glottolog",
+          "sourceVersionId": "glottolog-fbacec5aef91d1ea",
+          "originalRecordId": "gjun1238"
+        }
+      ]
+    },
+    {
+      "id": "lez-kiuri",
+      "languageId": "lez",
+      "name": "Kiuri",
+      "kind": "dialect",
+      "identifiers": {
+        "glottocode": "kiur1238"
+      },
+      "alternativeNames": [],
+      "provenance": [
+        {
+          "sourceId": "glottolog",
+          "sourceVersionId": "glottolog-fbacec5aef91d1ea",
+          "originalRecordId": "kiur1238"
+        }
+      ]
+    },
+    {
+      "id": "lez-kubachi",
+      "languageId": "lez",
+      "name": "Kubachi (Lezgian)",
+      "kind": "dialect",
+      "identifiers": {
+        "glottocode": "kuba1249"
+      },
+      "alternativeNames": [],
+      "provenance": [
+        {
+          "sourceId": "glottolog",
+          "sourceVersionId": "glottolog-fbacec5aef91d1ea",
+          "originalRecordId": "kuba1249"
+        }
+      ]
+    },
+    {
+      "id": "lez-mikrakh",
+      "languageId": "lez",
+      "name": "Mikrakh",
+      "kind": "dialect",
+      "identifiers": {},
+      "alternativeNames": [],
+      "provenance": [
+        {
+          "sourceId": "ids",
+          "sourceVersionId": "ids-a7111dca3597c26a",
+          "originalRecordId": "65",
+          "locator": "cldf/languages.csv"
+        }
+      ]
+    },
+    {
+      "id": "lez-quba",
+      "languageId": "lez",
+      "name": "Quba (Lezgian)",
+      "kind": "dialect",
+      "identifiers": {
+        "glottocode": "quba1246"
+      },
+      "alternativeNames": [],
+      "provenance": [
+        {
+          "sourceId": "glottolog",
+          "sourceVersionId": "glottolog-fbacec5aef91d1ea",
+          "originalRecordId": "quba1246"
+        }
+      ]
+    },
+    {
+      "id": "lez-stal",
+      "languageId": "lez",
+      "name": "Stal",
+      "kind": "dialect",
+      "identifiers": {
+        "glottocode": "stal1238"
+      },
+      "alternativeNames": [],
+      "provenance": [
+        {
+          "sourceId": "glottolog",
+          "sourceVersionId": "glottolog-fbacec5aef91d1ea",
+          "originalRecordId": "stal1238"
+        }
+      ]
+    },
+    {
+      "id": "lez-standard",
+      "languageId": "lez",
+      "name": "Standard Lezgian",
+      "kind": "standard",
+      "identifiers": {},
+      "alternativeNames": [],
+      "provenance": []
+    }
+  ]
+}

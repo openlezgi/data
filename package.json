@@ -7,7 +7,11 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "registry:build": "tsx scripts/build-registry.ts",
     "registry:validate": "tsx scripts/validate-registry.ts",
-    "corpus:analyze": "tsx scripts/analyze-all-corpora.ts"
+    "corpus:analyze": "tsx scripts/analyze-all-corpora.ts",
+    "languages:build": "tsx scripts/build-languages.ts",
+    "languages:validate": "tsx scripts/validate-languages.ts",
+    "data:build": "npm run registry:build && npm run languages:build",
+    "data:validate": "npm run registry:validate && npm run languages:validate"
   },
   "keywords": [],
   "author": "",
