@@ -1,0 +1,219 @@
+
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "OpenLezgi Lexical Dataset",
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["specificationVersion", "observations", "concepts"],
+    "properties": {
+        "specificationVersion": {
+            "type": "string",
+            "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "observations": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/observation" }
+        },
+        "concepts": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/concept" }
+        }
+    },
+    "$defs": {
+        "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "status": {
+            "enum": [
+                "unreviewed",
+                "verified",
+                "disputed",
+                "rejected"
+            ]
+        },
+        "language": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["languageId"],
+            "properties": {
+                "languageId": { "$ref": "#/$defs/id" },
+                "varietyId": { "$ref": "#/$defs/id" },
+                "script": {
+                    "type": "string",
+                    "pattern": "^[A-Z][a-z]{3}$"
+                }
+            }
+        },
+        "provenance": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["sourceId", "sourceVersionId"],
+            "properties": {
+                "sourceId": { "$ref": "#/$defs/id" },
+                "sourceVersionId": { "$ref": "#/$defs/id" },
+                "originalRecordId": { "type": "string" },
+                "locator": { "type": "string" },
+                "derivedFrom": {
+                    "type": "array",
+                    "items": { "type": "string" },
+                    "uniqueItems": true
+                }
+            }
+        },
+        "normalizedText": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "original",
+                "normalized",
+                "searchKey",
+                "language",
+                "normalizationVersion",
+                "changes"
+            ],
+            "properties": {
+                "original": { "type": "string", "minLength": 1 },
+                "normalized": { "type": "string", "minLength": 1 },
+                "searchKey": { "type": "string", "minLength": 1 },
+                "language": { "$ref": "#/$defs/language" },
+                "normalizationVersion": { "type": "string" },
+                "changes": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                            "ruleId",
+                            "original",
+                            "replacement"
+                        ],
+                        "properties": {
+                            "ruleId": { "type": "string" },
+                            "original": { "type": "string" },
+                            "replacement": { "type": "string" }
+                        }
+                    }
+                }
+            }
+        },
+        "candidate": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "form", "status"],
+            "properties": {
+                "id": { "$ref": "#/$defs/id" },
+                "form": { "$ref": "#/$defs/normalizedText" },
+                "status": { "$ref": "#/$defs/status" }
+            }
+        },
+        "gloss": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["text", "languageId"],
+            "properties": {
+                "text": { "type": "string", "minLength": 1 },
+                "languageId": { "$ref": "#/$defs/id" }
+            }
+        },
+        "representation": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["text", "kind"],
+            "properties": {
+                "text": { "type": "string", "minLength": 1 },
+                "kind": {
+                    "enum": [
+                        "processed-form",
+                        "transcription",
+                        "alternative",
+                        "segmentation"
+                    ]
+                },
+                "notation": { "type": "string" },
+                "segments": {
+                    "type": "array",
+                    "items": { "type": "string" }
+                }
+            }
+        },
+        "observation": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "id",
+                "language",
+                "originalValue",
+                "candidates",
+                "representations",
+                "glosses",
+                "status",
+                "provenance",
+                "raw"
+            ],
+            "properties": {
+                "id": { "$ref": "#/$defs/id" },
+                "language": { "$ref": "#/$defs/language" },
+                "originalValue": { "type": "string" },
+                "candidates": {
+                    "type": "array",
+                    "items": { "$ref": "#/$defs/candidate" }
+                },
+                "representations": {
+                    "type": "array",
+                    "items": { "$ref": "#/$defs/representation" }
+                },
+                "glosses": {
+                    "type": "array",
+                    "items": { "$ref": "#/$defs/gloss" }
+                },
+                "conceptId": { "$ref": "#/$defs/id" },
+                "partOfSpeech": {
+                    "enum": [
+                        "NOUN", "VERB", "ADJ", "ADV",
+                        "PRON", "DET", "NUM", "ADP",
+                        "AUX", "CCONJ", "SCONJ",
+                        "PART", "INTJ", "PROPN",
+                        "SYM", "PUNCT", "X"
+                    ]
+                },
+                "sourcePartOfSpeech": { "type": "string" },
+                "status": { "$ref": "#/$defs/status" },
+                "provenance": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": { "$ref": "#/$defs/provenance" }
+                },
+                "raw": { "type": "object" }
+            }
+        },
+        "concept": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "id", "name", "identifiers", "provenance"
+            ],
+            "properties": {
+                "id": { "$ref": "#/$defs/id" },
+                "name": { "type": "string", "minLength": 1 },
+                "description": { "type": "string" },
+                "identifiers": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                        "concepticon": {
+                            "type": "string",
+                            "pattern": "^[1-9][0-9]*$"
+                        }
+                    }
+                },
+                "provenance": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": { "$ref": "#/$defs/provenance" }
+                }
+            }
+        }
+    }
+}
+

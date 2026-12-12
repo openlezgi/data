@@ -1,5 +1,5 @@
 
-import type { Provenance } from "./source";
+import type { Provenance } from "./source.js";
 
 export type LanguageId = string;
 export type VarietyId = string;

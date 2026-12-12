@@ -1,0 +1,36 @@
+
+{
+    "id": "lez-cyrl",
+    "version": "0.1.0",
+    "status": "draft",
+    "language": {
+        "languageId": "lez",
+        "script": "Cyrl"
+    },
+    "name": "Lezgian Cyrillic",
+    "letters": [
+        "а", "б", "в", "г", "гъ", "гь",
+        "д", "е", "ё", "ж", "з", "и",
+        "й", "к", "къ", "кь", "кӀ",
+        "л", "м", "н", "о", "п", "пӀ",
+        "р", "с", "т", "тӀ", "у", "уь",
+        "ф", "х", "хъ", "хь", "ц", "цӀ",
+        "ч", "чӀ", "ш", "щ", "ъ", "ы",
+        "ь", "э", "ю", "я"
+    ],
+    "vowels": [
+        "а", "е", "ё", "и", "о",
+        "у", "уь", "ы", "э", "ю", "я"
+    ],
+    "multiCharacterLetters": [
+        "гъ", "гь", "къ", "кь",
+        "кӀ", "пӀ", "тӀ", "уь",
+        "хъ", "хь", "цӀ", "чӀ"
+    ],
+    "sources": [
+        "https://www.omniglot.com/writing/lezgi.htm",
+        "https://speak.tatar/ru/lit/lez/text/chi-alfavit/",
+        "https://en.wikipedia.org/wiki/Lezgian_language"
+    ]
+}
+

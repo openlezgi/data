@@ -1,22 +1,27 @@
 {
-  "name": "openlezgi",
-  "version": "1.0.0",
+  "name": "@openlezgi/data",
+  "version": "0.1.0",
   "description": "",
-  "main": "index.js",
+  "main": "./dist/lib/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "tsx --test tests/*.test.ts",
     "registry:build": "tsx scripts/build-registry.ts",
     "registry:validate": "tsx scripts/validate-registry.ts",
     "corpus:analyze": "tsx scripts/analyze-all-corpora.ts",
     "languages:build": "tsx scripts/build-languages.ts",
     "languages:validate": "tsx scripts/validate-languages.ts",
-    "data:build": "npm run registry:build && npm run languages:build",
-    "data:validate": "npm run registry:validate && npm run languages:validate"
+    "data:build": "npm run registry:build && npm run languages:build && npm run lexical:import",
+    "data:validate": "npm run registry:validate && npm run languages:validate && npm run lexical:validate",
+    "orthography:analyze": "tsx scripts/analyze-orthography.ts",
+    "lexical:import": "tsx scripts/import-lexical.ts",
+    "lexical:validate": "tsx scripts/validate-lexical.ts",
+    "dictionary": "tsx scripts/dictionary.ts",
+    "lib:build": "tsc -p tsconfig.lib.json && tsx scripts/prepare-library.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "dependencies": {
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
@@ -27,5 +32,16 @@
     "@types/node": "^26.6.12",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
-  }
+  },
+  "private": true,
+  "types": "./dist/lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/lib/index.d.ts",
+      "import": "./dist/lib/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ]
 }
